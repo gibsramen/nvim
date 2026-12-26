@@ -19,6 +19,10 @@ return {
                 default_direction = "left",
                 placement = "window",
             },
+            -- https://github.com/stevearc/aerial.nvim/issues/486
+            nav = {
+                win_opts = { winblend = 0 },
+            }
         })
     end,
 }
